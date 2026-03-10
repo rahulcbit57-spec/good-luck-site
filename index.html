@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Good Luck Vaishnavi ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+color:white;
+overflow:hidden;
+}
+
+.container{
+background:rgba(0,0,0,0.3);
+padding:40px;
+border-radius:20px;
+width:80%;
+max-width:500px;
+}
+
+h1{
+font-size:38px;
+margin-bottom:10px;
+}
+
+p{
+font-size:18px;
+}
+
+button{
+margin-top:20px;
+padding:12px 25px;
+font-size:18px;
+border:none;
+border-radius:10px;
+background:#ff2e63;
+color:white;
+cursor:pointer;
+}
+
+button:hover{
+background:#ff0055;
+}
+
+#message{
+display:none;
+margin-top:20px;
+font-size:19px;
+line-height:1.6;
+}
+
+.heart{
+position:absolute;
+color:white;
+font-size:20px;
+animation:float 6s linear infinite;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh);
+opacity:1;
+}
+100%{
+transform:translateY(-10vh);
+opacity:0;
+}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Good Luck Vaishnavi ❤️</h1>
+
+<p>A small surprise from Rahul</p>
+
+<button onclick="showMessage()">Open My Message</button>
+
+<div id="message">
+<p>
+Dear Vaishnavi 🌹<br><br>
+
+I just wanted to wish you *all the best* for your exams.  
+You are intelligent, hardworking and capable of achieving anything.
+
+I know you will do amazing in:
+
+✨ Organon of Medicine and Homeopathic Philosophy  
+✨ Fundamentals of Psychology  
+
+Believe in yourself the same way *I believe in you*.
+
+No matter what happens, I’m always proud of you. ❤️
+
+Good luck for your exam!
+
+<br><br>
+— Rahul 💖
+</p>
+</div>
+
+</div>
+
+<script>
+
+function showMessage(){
+document.getElementById("message").style.display="block";
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤️";
+heart.style.left=Math.random()*100+"vw";
+heart.style.animationDuration=(Math.random()*3+3)+"s";
+document.body.appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},6000);
+}
+
+setInterval(createHeart,500);
+
+</script>
+
+</body>
+</html>
